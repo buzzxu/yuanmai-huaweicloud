@@ -18,6 +18,11 @@
                 <artifactId>huaweicloud-log</artifactId>
                 <version>${project.version}</version>
             </dependency>
+            <dependency>
+                <groupId>com.yuanmai.cloud</groupId>
+                <artifactId>huaweicloud-log-log4j2</artifactId>
+                <version>${project.version}</version>
+            </dependency>
         </dependencies>
     </dependencyManagement>
 </project>
